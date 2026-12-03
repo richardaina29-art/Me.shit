@@ -266,7 +266,7 @@ form button:hover,
 
 footer {
     background: #080d18;
-    text-align: center;
+    /* text-align: center; */
     padding: 35px;
 }
 
